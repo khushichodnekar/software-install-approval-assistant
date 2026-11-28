@@ -1,0 +1,24 @@
+
+{
+  "risk_thresholds": {
+    "low": 25,
+    "medium": 50,
+    "high": 75
+  },
+  "decisions": {
+    "approve_max_risk": 24,
+    "manual_review_max_risk": 74,
+    "reject_min_risk": 75
+  },
+  "rules": {
+    "approved_package_managers": ["homebrew"],
+    "blocked_package_managers": ["unknown", "unverified"],
+    "blocked_software": ["qbittorrent", "tor browser", "anydesk"],
+    "manual_review_software": ["wireshark", "docker desktop"],
+    "approved_software": ["visual studio code"],
+    "require_verified_source": true,
+    "require_version_check": true,
+    "require_vulnerability_check": true,
+    "require_business_justification": true
+  }
+}

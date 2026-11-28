@@ -1,0 +1,61 @@
+
+{
+  "software": {
+    "visual studio code": {
+      "display_name": "Visual Studio Code",
+      "official_domain": "code.visualstudio.com",
+      "package_name": "visual-studio-code",
+      "package_type": "cask",
+      "category": "development"
+    },
+    "google chrome": {
+      "display_name": "Google Chrome",
+      "official_domain": "google.com/chrome",
+      "package_name": "google-chrome",
+      "package_type": "cask",
+      "category": "browser"
+    },
+    "anydesk": {
+      "display_name": "AnyDesk",
+      "official_domain": "anydesk.com",
+      "package_name": "anydesk",
+      "package_type": "cask",
+      "category": "remote_access"
+    },
+    "qbittorrent": {
+      "display_name": "qBittorrent",
+      "official_domain": "qbittorrent.org",
+      "package_name": "qbittorrent",
+      "package_type": "cask",
+      "category": "file_sharing"
+    },
+    "notepad++": {
+      "display_name": "Notepad++",
+      "official_domain": "notepad-plus-plus.org",
+      "package_name": null,
+      "package_type": null,
+      "category": "text_editor"
+    },
+    "docker desktop": {
+      "display_name": "Docker Desktop",
+      "official_domain": "docker.com",
+      "package_name": "docker-desktop",
+      "package_type": "cask",
+      "category": "development"
+    },
+    "wireshark": {
+      "display_name": "Wireshark",
+      "official_domain": "wireshark.org",
+      "package_name": "wireshark",
+      "package_type": "cask",
+      "category": "network_analysis"
+    },
+    "tor browser": {
+      "display_name": "Tor Browser",
+      "official_domain": "torproject.org",
+      "package_name": "tor-browser",
+      "package_type": "cask",
+      "category": "privacy_browser"
+    }
+  }
+}

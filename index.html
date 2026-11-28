@@ -1,0 +1,148 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Software Security Approval Assistant</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<header class="header">
+    <div>
+        <h1>SecureInstall</h1>
+        <p>Software Installation Approval Assistant</p>
+    </div>
+    <span class="status">● Security Monitoring</span>
+</header>
+
+<main class="container">
+
+    <section class="welcome">
+        <h2>Software Installation Requests</h2>
+        <p>Submit a request to evaluate its security risks and policy compliance.</p>
+    </section>
+
+    <section class="content-grid">
+
+        <div class="card">
+            <h2>New Installation Request</h2>
+
+            <form id="requestForm">
+
+                <label>Requester Name</label>
+                <input type="text" id="requester" required placeholder="Enter your name">
+
+                <label>Department</label>
+                <select id="department" required>
+                    <option value="">Select department</option>
+                    <option>Engineering</option>
+                    <option>Finance</option>
+                    <option>Sales</option>
+                    <option>HR</option>
+                    <option>Marketing</option>
+                    <option>Network Engineering</option>
+                </select>
+
+                <label>Software Name</label>
+                <input type="text" id="software" required placeholder="e.g. Visual Studio Code">
+
+                <label>Requested Version</label>
+                <input type="text" id="version" required placeholder="e.g. Latest or 114">
+
+                <label>Installation Source</label>
+                <input type="text" id="source" required placeholder="e.g. Homebrew">
+
+                <label>Business Justification</label>
+                <textarea id="justification" required
+                    placeholder="Why do you need this software?"></textarea>
+
+                <button type="submit" id="submitBtn">
+                    Assess Installation Request
+                </button>
+
+            </form>
+        </div>
+
+        <div class="card result-card">
+            <h2>Assessment Result</h2>
+
+            <div id="result">
+                <div class="empty-state">
+                    <span>🛡️</span>
+                    <p>Your assessment results will appear here.</p>
+                </div>
+            </div>
+        </div>
+
+    </section>
+
+    <section class="card dashboard">
+        <div class="dashboard-heading">
+            <div>
+                <h2>Request Dashboard</h2>
+                <p>Overview of all software installation requests</p>
+            </div>
+            <button class="refresh-btn" onclick="loadRequests()">
+                Refresh
+            </button>
+        </div>
+
+        <div class="stats">
+            <div class="stat-box">
+                <span>Total Requests</span>
+                <h3 id="totalCount">0</h3>
+            </div>
+
+            <div class="stat-box">
+                <span>Approved</span>
+                <h3 id="approvedCount">0</h3>
+            </div>
+
+            <div class="stat-box">
+                <span>Rejected</span>
+                <h3 id="rejectedCount">0</h3>
+            </div>
+
+            <div class="stat-box">
+                <span>Manual Review</span>
+                <h3 id="reviewCount">0</h3>
+            </div>
+        </div>
+
+        <div class="table-container">
+            <table>
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Requester</th>
+                        <th>Software</th>
+                        <th>Department</th>
+                        <th>Risk Score</th>
+                        <th>Decision</th>
+                        <th>Date</th>
+                    </tr>
+                </thead>
+
+                <tbody id="requestTable">
+                    <tr>
+                        <td colspan="7">No requests submitted yet.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+    </section>
+
+</main>
+
+<footer>
+    SecureInstall | Software Security Assessment System
+</footer>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>
